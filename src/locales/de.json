@@ -248,6 +248,34 @@
       "image": ["tool1"],
       "mockup": "tool1",
       "github": "https://github.com/darynazin/Visual-Monitor"
+    },
+    "5": {
+      "index": 4,
+      "title": "StitchWise KI-Nähmaschinenassistent",
+      "description": "Ein KI-Chatassistent auf Basis des Handbuchs für die Nähmaschine Primera FY 811, der praktische Hilfe bei Problemen bietet und passende Handbuchdiagramme neben der Antwort anzeigt.",
+      "fullDescription": {
+        "desc": "StitchWise bietet Besitzern einer Primera FY 811 verständliche, handbuchbasierte Anleitungen zum Einfädeln, Einrichten, zur Stichauswahl, Wartung und Fehlerbehebung. Die Antworten erscheinen in der Sprache der Frage und zeigen passende extrahierte Diagramme direkt neben den Anweisungen.",
+        "frontend": "Eine responsive Chatoberfläche, entwickelt mit React, TypeScript und Vite. Bereitstellung über Netlify.",
+        "backend": "Entwickelt mit Node.js und Express. OpenAI und die Handbuchsuche verankern Antworten im PDF-Handbuch; zitierte Diagramme werden für den Chat extrahiert. Bereitstellung über Render."
+      },
+      "features": [
+        {
+          "frontend": [
+            "Handbuchbasierter Chat: Fragen zur Bedienung, zum Einfädeln, Einrichten, zur Stichauswahl, Wartung und Fehlerbehebung der Primera FY 811 stellen.",
+            "Eingebundene Handbuchdiagramme: Extrahierte Diagramme direkt neben dem zugehörigen Antworttext anzeigen.",
+            "Sprachbewusste Antworten: In der Sprache der jeweils neuesten Frage antworten.",
+            "Responsive Oberfläche: Den Chat auf Desktop- und Mobilgeräten verwenden."
+          ],
+          "backend": [
+            "Retrieval-Augmented Generation: Relevante Handbuchabschnitte abrufen, um Antworten in der Dokumentation der Primera FY 811 zu verankern.",
+            "Diagrammextraktion: Diagramme aus zitierten PDF-Seiten extrahieren und bereitstellen, ohne den umgebenden Seitentext anzuzeigen.",
+            "Ursprungsbeschränkte API: CORS für das bereitgestellte Netlify-Frontend konfigurieren."
+          ],
+          "automation": [
+            "Continuous Integration: Linting, Unit-Tests und Workspace-Builds mit GitHub Actions ausführen."
+          ]
+        }
+      ]
     }
   },
   "contact": {

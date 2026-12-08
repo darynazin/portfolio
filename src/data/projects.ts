@@ -17,9 +17,14 @@ import gadgets3 from "../assets/images/niceGadgets3.png";
 import gadgets4 from "../assets/images/niceGadgets4.png";
 import gadgetsMockup from "../assets/images/gadgets_mokup.png";
 
+import stitchwise1 from "../assets/images/stitchwise1.png";
+import stitchwise2 from "../assets/images/stitchwise2.png";
+import stitchwiseMockup from "../assets/images/stitchwise-mockup.svg";
+
 import tool1 from "../assets/images/webTool.png";
 
-import { javaScriptIcon, typeScriptIcon, reactIcon, reduxIcon, tailwindIcon, axiosIcon, netlifyIcon, sassIcon, htmlIcon, cssIcon, daisyUIIcon, nodeJsIcon, viteIcon, formikIcon, mongodbIcon, mongooseIcon } from "./stack";
+
+import { javaScriptIcon, typeScriptIcon, reactIcon, reduxIcon, tailwindIcon, axiosIcon, netlifyIcon, sassIcon, htmlIcon, cssIcon, daisyUIIcon, nodeJsIcon, viteIcon, formikIcon, mongodbIcon, mongooseIcon, expressIcon, githubIcon } from "./stack";
 
 import type { ProjectProps } from "../types/projects";
 
@@ -226,4 +231,61 @@ export const projects: ProjectProps[] = [
     mockup: tool1,
     github: "https://github.com/darynazin/Visual-Monitor",
   },
-]
+  {
+    index: 4,
+    title: "StitchWise AI Sewing Assistant",
+    description:
+      "A manual-grounded AI chat assistant for the Primera FY 811 sewing machine, with practical troubleshooting guidance and relevant manual diagrams displayed beside the answer.",
+    fullDescription: {
+      desc: "StitchWise helps Primera FY 811 owners find clear, manual-based guidance for threading, setup, stitch selection, maintenance, and troubleshooting. Answers follow the user's language and show extracted diagrams beside the relevant instructions.",
+      frontend:
+        "Built with React, TypeScript, and Vite as a responsive chat interface. Deployed on Netlify.",
+      backend:
+        "Built with Node.js and Express. Uses OpenAI and manual retrieval to ground answers in the machine's PDF manual, then extracts cited diagrams for the chat. Deployed on Render.",
+    },
+    features: [
+      {
+        frontend: [
+          "Manual-Grounded Chat: Ask questions about operating, threading, setup, stitch selection, maintenance, and troubleshooting the Primera FY 811.",
+          "Inline Manual Diagrams: Display extracted manual diagrams beside the relevant answer text.",
+          "Language-Aware Answers: Respond in the language of the latest user question.",
+          "Responsive Interface: Use the chat on desktop and mobile screens.",
+        ],
+        backend: [
+          "Retrieval-Augmented Generation: Retrieve relevant manual passages to ground responses in the Primera FY 811 documentation.",
+          "Diagram Extraction: Extract and serve diagrams from cited PDF pages without displaying the surrounding page text.",
+          "Origin-Restricted API: Configure CORS for the deployed Netlify frontend.",
+        ],
+        automation: [
+          "Continuous Integration: Run lint, unit tests, and workspace builds in GitHub Actions.",
+        ],
+      },
+    ],
+    tech: [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Node.js",
+      "Express",
+      "OpenAI API",
+      "PDF parsing",
+      "Netlify",
+      "Render",
+      "GitHub Actions",
+      "pnpm",
+    ],
+    icons: [
+      [typeScriptIcon, "TypeScript"],
+      [reactIcon, "React"],
+      [viteIcon, "Vite"],
+      [nodeJsIcon, "Node.js"],
+      [expressIcon, "Express"],
+      [netlifyIcon, "Netlify"],
+      [githubIcon, "GitHub Actions"],
+    ],
+    image: [stitchwise1, stitchwise2],
+    mockup: stitchwiseMockup,
+    demo: "https://stitchwise.netlify.app/",
+    github: "https://github.com/darynazin/stealth_project",
+  },
+];

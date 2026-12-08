@@ -245,6 +245,34 @@
       "mockup": "tool1",
       "github": "https://github.com/darynazin/Visual-Monitor"
     },
+    "5": {
+      "index": 4,
+      "title": "StitchWise AI Sewing Assistant",
+      "description": "A manual-grounded AI chat assistant for the Primera FY 811 sewing machine, with practical troubleshooting guidance and relevant manual diagrams displayed beside the answer.",
+      "fullDescription": {
+        "desc": "StitchWise helps Primera FY 811 owners find clear, manual-based guidance for threading, setup, stitch selection, maintenance, and troubleshooting. Answers follow the user's language and show extracted diagrams beside the relevant instructions.",
+        "frontend": "Built with React, TypeScript, and Vite as a responsive chat interface. Deployed on Netlify.",
+        "backend": "Built with Node.js and Express. Uses OpenAI and manual retrieval to ground answers in the machine's PDF manual, then extracts cited diagrams for the chat. Deployed on Render."
+      },
+      "features": [
+        {
+          "frontend": [
+            "Manual-Grounded Chat: Ask questions about operating, threading, setup, stitch selection, maintenance, and troubleshooting the Primera FY 811.",
+            "Inline Manual Diagrams: Display extracted manual diagrams beside the relevant answer text.",
+            "Language-Aware Answers: Respond in the language of the latest user question.",
+            "Responsive Interface: Use the chat on desktop and mobile screens."
+          ],
+          "backend": [
+            "Retrieval-Augmented Generation: Retrieve relevant manual passages to ground responses in the Primera FY 811 documentation.",
+            "Diagram Extraction: Extract and serve diagrams from cited PDF pages without displaying the surrounding page text.",
+            "Origin-Restricted API: Configure CORS for the deployed Netlify frontend."
+          ],
+          "automation": [
+            "Continuous Integration: Run lint, unit tests, and workspace builds in GitHub Actions."
+          ]
+        }
+      ]
+    },
     "contact": {
       "title": "Contact Me",
       "getInTouch": "Get in touch",
