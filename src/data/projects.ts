@@ -17,8 +17,8 @@ import gadgets3 from "../assets/images/niceGadgets3.png";
 import gadgets4 from "../assets/images/niceGadgets4.png";
 import gadgetsMockup from "../assets/images/gadgets_mokup.png";
 
-import stitchwise1 from "../assets/images/stitchwise1.png";
-import stitchwise2 from "../assets/images/stitchwise2.png";
+import stitchwise1 from "../assets/images/StitchWise1.png";
+import stitchwise2 from "../assets/images/StitchWise2.png";
 import stitchwiseMockup from "../assets/images/stitchwise-mockup.svg";
 
 import tool1 from "../assets/images/webTool.png";
