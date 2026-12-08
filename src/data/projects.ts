@@ -19,7 +19,7 @@ import gadgetsMockup from "../assets/images/gadgets_mokup.png";
 
 import stitchwise1 from "../assets/images/StitchWise1.png";
 import stitchwise2 from "../assets/images/StitchWise2.png";
-import stitchwiseMockup from "../assets/images/stitchwise-mockup.svg";
+import stitchwiseMockup from "../assets/images/stitchwise-mockup.png";
 
 import tool1 from "../assets/images/webTool.png";
 
