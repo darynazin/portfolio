@@ -252,9 +252,9 @@
     "5": {
       "index": 4,
       "title": "StitchWise KI-Nähmaschinenassistent",
-      "description": "Ein KI-Chatassistent auf Basis des Handbuchs für die Nähmaschine Primera FY 811, der praktische Hilfe bei Problemen bietet und passende Handbuchdiagramme neben der Antwort anzeigt.",
+      "description": "Ich habe StitchWise entwickelt, um meine Primera FY 811 einfacher bedienen zu können. Das Tool macht aus dem Handbuch verständliche Antworten mit passenden Diagrammen zum Einfädeln, Einrichten und zur Fehlerbehebung.",
       "fullDescription": {
-        "desc": "StitchWise bietet Besitzern einer Primera FY 811 verständliche, handbuchbasierte Anleitungen zum Einfädeln, Einrichten, zur Stichauswahl, Wartung und Fehlerbehebung. Die Antworten erscheinen in der Sprache der Frage und zeigen passende extrahierte Diagramme direkt neben den Anweisungen.",
+        "desc": "Ich besitze eine Primera FY 811 und wollte schneller Hilfe zur Maschine finden, statt jedes Mal im Handbuch suchen zu müssen. Deshalb habe ich StitchWise entwickelt: Der Assistent beantwortet meine Fragen zum Einfädeln, Einrichten, zur Stichauswahl, Wartung und Fehlerbehebung verständlich und zeigt passende Handbuchdiagramme direkt neben den Anweisungen.",
         "frontend": "Eine responsive Chatoberfläche, entwickelt mit React, TypeScript und Vite. Bereitstellung über Netlify.",
         "backend": "Entwickelt mit Node.js und Express. OpenAI und die Handbuchsuche verankern Antworten im PDF-Handbuch; zitierte Diagramme werden für den Chat extrahiert. Bereitstellung über Render."
       },

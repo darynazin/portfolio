@@ -235,9 +235,9 @@ export const projects: ProjectProps[] = [
     index: 4,
     title: "StitchWise AI Sewing Assistant",
     description:
-      "A manual-grounded AI chat assistant for the Primera FY 811 sewing machine, with practical troubleshooting guidance and relevant manual diagrams displayed beside the answer.",
+      "I built StitchWise to make it easier for me to use my Primera FY 811, turning its manual into clear answers with relevant diagrams for threading, setup, and troubleshooting.",
     fullDescription: {
-      desc: "StitchWise helps Primera FY 811 owners find clear, manual-based guidance for threading, setup, stitch selection, maintenance, and troubleshooting. Answers follow the user's language and show extracted diagrams beside the relevant instructions.",
+      desc: "I own a Primera FY 811 and wanted an easier way to get help with it than searching through the manual. I built StitchWise to answer my questions about threading, setup, stitch selection, maintenance, and troubleshooting in clear language, with relevant manual diagrams shown alongside the instructions.",
       frontend:
         "Built with React, TypeScript, and Vite as a responsive chat interface. Deployed on Netlify.",
       backend:
