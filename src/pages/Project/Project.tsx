@@ -45,8 +45,7 @@ function Project() {
     );
   }
 
-  // JSON keys are "1", "2", "3", and "4".
-  const projectKey = String(projects.indexOf(project) + 1);
+  const projectKey = String(project.index + 1);
 
   const translatedProject = t(`projects.${projectKey}`, {
     returnObjects: true,
