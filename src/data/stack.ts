@@ -30,6 +30,7 @@ import axiosIcon from "../assets/images/axios.svg";
 import formikIcon from "../assets/images/formik.png";
 import netlifyIcon from "../assets/images/netlify.svg";
 import mongooseIcon from "../assets/images/mongoose.png";
+import openAiIcon from "../assets/images/openai-light.svg";
 import type { Section } from "../types/stack";
 
 export const stack: Section[] = [
@@ -93,6 +94,11 @@ export const stack: Section[] = [
       
     ],
   },
+  {
+    index: 5,
+    title: "AI",
+    items: [{ idx: 0, name: "OpenAI API", icon: openAiIcon }],
+  },
 ];
 
 
@@ -129,4 +135,5 @@ export {
   formikIcon,
   netlifyIcon,
   mongooseIcon,
+  openAiIcon,
 };

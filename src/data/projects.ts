@@ -21,7 +21,7 @@ import stitchwise1 from "../assets/images/StitchWise1.png";
 import stitchwise2 from "../assets/images/StitchWise2.png";
 import stitchwiseMockup from "../assets/images/stitchwise-mockup.png";
 
-import { javaScriptIcon, typeScriptIcon, reactIcon, reduxIcon, tailwindIcon, axiosIcon, netlifyIcon, sassIcon, htmlIcon, cssIcon, daisyUIIcon, nodeJsIcon, viteIcon, formikIcon, mongodbIcon, mongooseIcon, expressIcon, githubIcon } from "./stack";
+import { javaScriptIcon, typeScriptIcon, reactIcon, reduxIcon, tailwindIcon, axiosIcon, netlifyIcon, sassIcon, htmlIcon, cssIcon, daisyUIIcon, nodeJsIcon, viteIcon, formikIcon, mongodbIcon, mongooseIcon, expressIcon, githubIcon, openAiIcon } from "./stack";
 
 import type { ProjectProps } from "../types/projects";
 
@@ -75,6 +75,7 @@ export const projects: ProjectProps[] = [
       [viteIcon, "Vite"],
       [nodeJsIcon, "Node.js"],
       [expressIcon, "Express"],
+      [openAiIcon, "AI"],
       [netlifyIcon, "Netlify"],
       [githubIcon, "GitHub Actions"],
     ],
