@@ -63,9 +63,8 @@ function Projects() {
               >
                 <div className="project-card-content">
                   <div
-                    className={`project-card-info ${
-                      visible ? "visible" : ""
-                    }`}
+                    className={`project-card-info ${visible ? "visible" : ""
+                      }`}
                   >
                     <div className="project-card-text">
                       <h3 className="project-card-title">
@@ -93,15 +92,17 @@ function Projects() {
                           </a>
                         )}
 
-                        <a
-                          href={project.github}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="project-card-btn btn2"
-                          onClick={(event) => event.stopPropagation()}
-                        >
-                          Code
-                        </a>
+                        {project.github && (
+                          <a
+                            href={project.github}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-card-btn btn2"
+                            onClick={(event) => event.stopPropagation()}
+                          >
+                            Code
+                          </a>
+                        )}
                       </div>
                     </div>
                   </div>
