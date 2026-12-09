@@ -46,6 +46,9 @@ function Project() {
   }
 
   const projectKey = String(project.index + 1);
+  const projectPosition = projects.indexOf(project);
+  const nextProject = projects[(projectPosition + 1) % projects.length];
+  const nextProjectSlug = nextProject.title.toLowerCase().replace(/\s+/g, "-");
 
   const translatedProject = t(`projects.${projectKey}`, {
     returnObjects: true,
@@ -150,6 +153,16 @@ function Project() {
             ))}
           </div>
         </section>
+
+        <nav className="project__navigation" aria-label={t("projects.sections.navigation")}>
+          <Link
+            to={`/portfolio/${nextProjectSlug}`}
+            className="project__next"
+          >
+            {t("navigation.nextProject")}
+            <span aria-hidden="true">→</span>
+          </Link>
+        </nav>
       </div>
     </main>
   );
