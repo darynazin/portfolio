@@ -209,46 +209,6 @@
       "demo": "https://daryna-z.github.io/BOSE-landing/",
       "github": "https://github.com/daryna-z/BOSE-landing"
     },
-    "4": {
-      "index": 3,
-      "title": "Visual Monitor — Tool für visuelle Regressionstests",
-      "description": "Eigenständige Entwicklung eines Tools für die Website der Lichtline GmbH, um visuelle Änderungen zu erkennen und Regressionstests bei der Aktualisierung wiederverwendbarer Website-Module zu vereinfachen. Das Tool half dabei, die visuelle Konsistenz aktualisierter Module auf verschiedenen Seiten zu überprüfen.",
-      "fullDescription": {
-        "desc": "Entwickelt, um Regressionstests bei der Aktualisierung wiederverwendbarer Website-Module zu vereinfachen. Das Tool half dabei, die Konsistenz von Moduländerungen auf verschiedenen Seiten zu überprüfen, auf denen dieselben Komponenten in unterschiedlichen Kontexten verwendet wurden. Dadurch wurde der manuelle Testaufwand reduziert und die Fehlererkennung erleichtert.",
-        "automation": "Entwickelt mit TypeScript, Playwright und Node.js unter Verwendung von Chromium zur Browserautomatisierung. Integration von Pixelmatch für pixelgenaue Bildvergleiche und PNGJS für die Bildverarbeitung. Stabilisierung der Screenshots durch Entfernen von Cookie-Overlays, Deaktivieren von Animationen und Maskieren von Videoplayern."
-      },
-      "features": [
-        {
-          "automation": [
-            "Überwachung mehrerer Seiten: Automatische Erstellung und Vergleich von ganzseitigen Screenshots für 24 konfigurierte Website-Seiten.",
-            "Automatische Erstellung von Referenzbildern: Generierung von Referenz-Screenshots, wenn für eine Seite noch kein Referenzbild gespeichert ist.",
-            "Erkennung visueller Unterschiede: Vergleich von Screenshots mithilfe konfigurierbarer Farbempfindlichkeit und Schwellenwerte für geänderte Pixel.",
-            "Hervorhebung von Unterschieden: Speicherung aktualisierter Screenshots zusammen mit Bildern, die erkannte Pixelunterschiede hervorheben.",
-            "Screenshot-Stabilisierung: Entfernen von Cookie- und Einwilligungs-Overlays sowie Deaktivieren von Animationen und Übergängen vor der Aufnahme.",
-            "Maskierung von Videos: Ausschluss von Videoplayern, Steuerelementen und Ladeanzeigen aus Vergleichen, um inkonsistente Ergebnisse zu reduzieren.",
-            "Erkennung von Größenänderungen: Erkennung veränderter Screenshot-Abmessungen und Speicherung einer separaten visuellen Kennzeichnung.",
-            "Nicht blockierende visuelle Prüfungen: Protokollierung visueller Unterschiede, ohne den Test fehlschlagen zu lassen oder nachfolgende Seitenvergleiche zu stoppen.",
-            "Zeitgestempelte Ergebnisse: Speicherung erkannter Änderungen mit Seitennamen und Zeitstempeln zur späteren Überprüfung.",
-            "Bereinigungsbefehl: Löschen generierter Änderungsbilder unter Beibehaltung der Referenz-Screenshots."
-          ]
-        }
-      ],
-      "tech": [
-        "TypeScript",
-        "Playwright",
-        "Node.js",
-        "Chromium",
-        "Pixelmatch",
-        "PNGJS"
-      ],
-      "icons": [
-        ["nodeJsIcon", "Node.js"],
-        ["typeScriptIcon", "TypeScript"]
-      ],
-      "image": ["tool1"],
-      "mockup": "tool1",
-      "github": "https://github.com/darynazin/Visual-Monitor"
-    },
     "5": {
       "index": 4,
       "title": "StitchWise KI-Nähmaschinenassistent",

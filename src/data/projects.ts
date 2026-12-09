@@ -21,9 +21,6 @@ import stitchwise1 from "../assets/images/StitchWise1.png";
 import stitchwise2 from "../assets/images/StitchWise2.png";
 import stitchwiseMockup from "../assets/images/stitchwise-mockup.png";
 
-import tool1 from "../assets/images/webTool.png";
-
-
 import { javaScriptIcon, typeScriptIcon, reactIcon, reduxIcon, tailwindIcon, axiosIcon, netlifyIcon, sassIcon, htmlIcon, cssIcon, daisyUIIcon, nodeJsIcon, viteIcon, formikIcon, mongodbIcon, mongooseIcon, expressIcon, githubIcon } from "./stack";
 
 import type { ProjectProps } from "../types/projects";
@@ -84,7 +81,6 @@ export const projects: ProjectProps[] = [
     image: [stitchwise1, stitchwise2],
     mockup: stitchwiseMockup,
     demo: "https://stitchwise.netlify.app/",
-    github: "https://github.com/darynazin/stealth_project",
   },
   {
     index: 0,
@@ -244,48 +240,5 @@ export const projects: ProjectProps[] = [
     mockup: boseMockup,
     demo: "https://daryna-z.github.io/BOSE-landing/",
     github: "https://github.com/daryna-z/BOSE-landing",
-  },
-  {
-    index: 3,
-    title: "Visual Monitor — Website Visual Regression Tool",
-    description: 
-    "Independently developed a tool for Lichtline GmbH’s website to detect visual changes and streamline regression testing when updating reusable website modules. Helped verify that module updates remained visually consistent across pages.",
-    fullDescription: {
-      desc:
-        "Developed to streamline regression testing when updating reusable website modules. The tool helped verify module changes remained consistent across pages where the same components were used in different contexts, reducing manual testing effort and making it easier to identify issues.",
-      automation:
-        "Developed with TypeScript, Playwright, and Node.js, using Chromium for browser automation. Integrated Pixelmatch for pixel-level image comparison and PNGJS for image processing. Stabilizes screenshots by removing cookie overlays, disabling animations, and masking video players.",
-    },
-    features: [
-      {
-        automation: [
-          "Multi-Page Monitoring: Automatically capture and compare full-page screenshots across 24 configured website pages.",
-          "Automatic Baseline Creation: Generate reference screenshots when a page does not yet have a saved baseline.",
-          "Visual Difference Detection: Compare screenshots using configurable color sensitivity and changed-pixel thresholds.",
-          "Highlighted Difference Images: Save updated screenshots alongside images highlighting detected pixel differences.",
-          "Screenshot Stabilization: Remove cookie and consent overlays and disable animations and transitions before capture.",
-          "Video Masking: Exclude video players, controls, and loading indicators from comparisons to reduce inconsistent results.",
-          "Dimension Change Detection: Identify screenshot size changes and save a separate visual indicator.",
-          "Non-Blocking Visual Checks: Record visual differences without failing the test or stopping subsequent page comparisons.",
-          "Timestamped Results: Preserve detected changes with page names and timestamps for later review.",
-          "Cleanup Command: Clear generated change images while preserving baseline screenshots.",
-        ],
-      },
-    ],
-    tech: [
-      "TypeScript",
-      "Playwright",
-      "Node.js",
-      "Chromium",
-      "Pixelmatch",
-      "PNGJS",
-    ],
-    icons: [
-      [nodeJsIcon, "Node.js"],
-      [typeScriptIcon, "TypeScript"],
-    ],
-    image: [tool1],
-    mockup: tool1,
-    github: "https://github.com/darynazin/Visual-Monitor",
   },
 ];
